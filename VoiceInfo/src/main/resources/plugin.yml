@@ -1,0 +1,8 @@
+name: VoiceInfo
+version: 1.0
+main: ru.muffetcraft.voiceinfo.VoiceInfo
+api-version: '26.3'
+commands:
+  voice:
+    description: Информация о голосовом чате на сервере
+    usage: /voice
